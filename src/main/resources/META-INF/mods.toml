@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[54,)"
+license="MIT"
+[[mods]]
+modId="minerhelper"
+version="1.0.0"
+displayName="MinerHelper"
+[[dependencies.minerhelper]]
+    modId="forge"
+    mandatory=true
+    versionRange="[54,)"
+    ordering="NONE"
+    side="CLIENT"
+[[dependencies.minerhelper]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.4,1.21.5)"
+    ordering="NONE"
+    side="CLIENT"
